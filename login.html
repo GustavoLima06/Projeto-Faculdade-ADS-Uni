@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzAwNjYzMyIvPgogIDx0ZXh0IHg9IjE2IiB5PSIyMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRDPC90ZXh0Pgo8L3N2Zz4=">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TELECALL - Login</title>
+
+<link rel="stylesheet" href="telecall.css">
+</head>
+<body>
+<div class="tc-toast-wrap" id="toastWrap"></div>
+<div class="login-page">
+  <div class="login-left">
+    <div>
+      <div class="lf-logo">
+        <div class="lf-logo-box">TC</div>
+        <div><strong>TELECALL</strong><small>Portal CPaaS</small></div>
+      </div>
+      <div class="lf-headline">
+        <h1>Conectividade <span>inteligente</span> para sua empresa</h1>
+        <p>Internet dedicada, telefonia IP, mobilidade e soluções de rede. Tudo em um único portal.</p>
+      </div>
+      <div class="lf-features">
+        <div class="lf-feat"><div class="lf-feat-ic">🌐</div><div class="lf-feat-text"><strong>Internet de Alta Performance</strong><span>Fibra óptica com SLA 99,5% e suporte técnico 24h</span></div></div>
+        <div class="lf-feat"><div class="lf-feat-ic">📞</div><div class="lf-feat-text"><strong>Telefonia IP na Nuvem</strong><span>PABX virtual com ramais ilimitados e ativação em 48h</span></div></div>
+        <div class="lf-feat"><div class="lf-feat-ic">📱</div><div class="lf-feat-text"><strong>Mobilidade Empresarial</strong><span>Celular corporativo com a maior rede do Brasil</span></div></div>
+      </div>
+    </div>
+    <div class="lf-testimonial">
+      <p>"A Telecall foi parceira estratégica nas Olimpíadas Rio 2016. Infraestrutura impecável e atendimento excepcional."</p>
+      <cite>— Diego Mendes · Australian Olympic Committee</cite>
+    </div>
+  </div>
+  <div class="login-right">
+    <div class="lr-header">
+      <h2>Bem-vindo de volta 👋</h2>
+      <p>Acesse o portal CPaaS da Telecall</p>
+    </div>
+    <form id="loginForm" novalidate>
+      <div class="tc-field">
+        <label>Login</label>
+        <input type="text" id="loginInput" placeholder="Seu login (6 letras)" maxlength="6" autocomplete="username">
+        <div class="tc-hint" id="hLogin"></div>
+      </div>
+      <div class="tc-field">
+        <label>Senha</label>
+        <div class="pw-wrap">
+          <input type="password" id="passInput" placeholder="Sua senha (8 letras)" maxlength="8" autocomplete="current-password">
+          <span class="pw-eye" onclick="togglePass('passInput',this)">👁</span>
+        </div>
+        <div class="tc-hint" id="hPass"></div>
+      </div>
+      <div class="tc-check-row">
+        <label><input type="checkbox" id="remember"> Lembrar de mim</label>
+        <a href="#">Esqueci a senha</a>
+      </div>
+      <button type="submit" class="tc-btn tc-btn-primary">Entrar</button>
+    </form>
+    <div class="tc-divider">ou</div>
+    <a href="cadastro.html"><button class="tc-btn tc-btn-secondary">Criar nova conta</button></a>
+    <div class="tc-terms">Ao acessar, você concorda com os<br><a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a> da Telecall</div>
+  </div>
+</div>
+
+<script src="telecall.js"></script>
+<script>initLoginPage();</script>
+</body>
+</html>

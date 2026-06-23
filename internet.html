@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzAwNjYzMyIvPgogIDx0ZXh0IHg9IjE2IiB5PSIyMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRDPC90ZXh0Pgo8L3N2Zz4=">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TELECALL - Internet</title>
+<link rel="stylesheet" href="telecall.css">
+</head>
+<body>
+  <div class="topbar-access">
+    <span>Acessibilidade:</span>
+    <div class="acc-controls">
+      <button class="ic-btn" id="themeBtn" onclick="toggleTheme()" title="Alternar tema">🌙</button>
+      <button class="ic-btn" onclick="zoomOut()">A−</button>
+      <button class="ic-btn" onclick="zoomIn()">A+</button>
+      <button class="ic-btn" onclick="resetAccessibility()">↺</button>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="brand">
+      <a href="index.html" style="display:flex;align-items:center;gap:8px;text-decoration:none">
+        <div class="logo-box">TC</div>
+        <div class="brand-text"><strong>TELECALL</strong><small>Portal CPaaS</small></div>
+      </a>
+    </div>
+    <div class="nav-menu">
+      <div class="nav-item">
+        <a class="nav-link-top" href="index.html">Início</a>
+      </div>
+      <div class="nav-item mega-item">
+        <span class="nav-link-top">🌐 Internet <span class="arrow">▾</span></span>
+        <div class="mega-dropdown">
+          <div class="mega-col">
+            <div class="mega-label">Conectividade</div>
+            <a class="mega-link" href="internet.html">📡 <strong>Internet Dedicada</strong></a>
+            <a class="mega-link" href="internet.html">⚡ <strong>Banda Larga Fibra</strong></a>
+          </div>
+          <div class="mega-cta">
+            <div style="font-size:1.6rem;margin-bottom:8px">🌐</div>
+            <strong>Fibra para empresas</strong>
+            <p>Alta disponibilidade com suporte 24h</p>
+            <a href="internet.html"><button>Ver planos →</button></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item mega-item">
+        <span class="nav-link-top">📞 Telefonia <span class="arrow">▾</span></span>
+        <div class="mega-dropdown">
+          <div class="mega-col">
+            <div class="mega-label">Soluções de Voz</div>
+            <a class="mega-link" href="telefonia.html">☁️ <strong>PABX IP Virtual</strong></a>
+            <a class="mega-link" href="telefonia.html">🔌 <strong>E1 / SIP Trunk</strong></a>
+          </div>
+          <div class="mega-cta">
+            <div style="font-size:1.6rem;margin-bottom:8px">📞</div>
+            <strong>Telefonia IP</strong>
+            <p>Ativação em até 48h úteis</p>
+            <a href="telefonia.html"><button>Ver planos →</button></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item mega-item">
+        <span class="nav-link-top">🔗 Rede &amp; Infra <span class="arrow">▾</span></span>
+        <div class="mega-dropdown">
+          <div class="mega-col">
+            <div class="mega-label">Infraestrutura</div>
+            <a class="mega-link" href="rede.html">🏢 <strong>Ponto-a-Ponto</strong></a>
+            <a class="mega-link" href="rede.html">🕸️ <strong>MPLS</strong></a>
+          </div>
+          <div class="mega-cta">
+            <div style="font-size:1.6rem;margin-bottom:8px">🔗</div>
+            <strong>Rede Corporativa</strong>
+            <p>SLA 99,9% com redundância total</p>
+            <a href="rede.html"><button>Ver soluções →</button></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item mega-item">
+        <span class="nav-link-top">📱 Mobilidade <span class="arrow">▾</span></span>
+        <div class="mega-dropdown mega-dropdown--sm">
+          <div class="mega-col">
+            <div class="mega-label">Celular Empresarial</div>
+            <a class="mega-link" href="mobilidade.html">📱 <strong>Celular Empresarial</strong></a>
+
+          </div>
+          <div class="mega-cta">
+            <div style="font-size:1.6rem;margin-bottom:8px">📱</div>
+            <strong>Mobilidade Total</strong>
+            <p>Roaming nacional e internacional</p>
+            <a href="mobilidade.html"><button>Ver planos →</button></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item mega-item">
+        <span class="nav-link-top">🎯 Soluções <span class="arrow">▾</span></span>
+        <div class="mega-dropdown">
+          <div class="mega-col">
+            <div class="mega-label">Soluções Especiais</div>
+            <a class="mega-link" href="solucoes.html">🎪 <strong>Internet para Eventos</strong></a>
+            <a class="mega-link" href="solucoes.html">🖥️ <strong>Outsourcing de TI</strong></a>
+          </div>
+          <div class="mega-cta">
+            <div style="font-size:1.6rem;margin-bottom:8px">🎯</div>
+            <strong>Soluções sob medida</strong>
+            <p>Projetos personalizados para seu negócio</p>
+            <a href="solucoes.html"><button>Falar com consultor →</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">☰</button>
+      <a href="proposta.html" class="cart-icon-btn" title="Carrinho">🛒<span class="cart-badge hidden" id="cartBadgeTop">0</span></a>
+      <a href="suporte.html"><button class="nav-btn-outline nav-hide-sm">Suporte Técnico</button></a>
+      <div class="userchip nav-hide-sm"><div class="av" id="avatarInitial">G</div><span id="userName">Usuário</span></div>
+      <button class="nav-btn-logout nav-hide-sm" onclick="doLogout()">⏻ Sair</button>
+    </div>
+  </nav>
+  <div id="contactModal" class="contact-modal-overlay" onclick="if(event.target===this)closeContactModal()">
+    <div class="contact-modal-box">
+      <button class="contact-modal-close" onclick="closeContactModal()">✕</button>
+      <div class="contact-modal-header">
+        <div class="contact-modal-logo">TC</div>
+        <div><h2>Fale com a Telecall</h2><p>Preencha e entraremos em contato em até 2h úteis</p></div>
+      </div>
+      <div class="contact-modal-body">
+        <div class="contact-tabs">
+          <button class="ctab active" onclick="switchContactTab('form',this)">✉️ Formulário</button>
+          <button class="ctab" onclick="switchContactTab('whatsapp',this)">💬 WhatsApp</button>
+          <button class="ctab" onclick="switchContactTab('phone',this)">📞 Telefone</button>
+        </div>
+        <div id="ctab-form" class="ctab-panel active">
+          <div class="cform-row">
+            <div class="cform-field"><label>Nome completo *</label><input type="text" id="c-nome" placeholder="Seu nome"></div>
+            <div class="cform-field"><label>Empresa</label><input type="text" id="c-empresa" placeholder="Nome da empresa"></div>
+          </div>
+          <div class="cform-row">
+            <div class="cform-field"><label>E-mail *</label><input type="email" id="c-email" placeholder="email@empresa.com"></div>
+            <div class="cform-field"><label>Telefone / WhatsApp *</label><input type="tel" id="c-tel" placeholder="(21) 99999-9999" oninput="fmtPhone(this)"></div>
+          </div>
+          <div class="cform-field">
+            <label>Serviço de interesse</label>
+            <select id="c-servico">
+              <option value="">Selecione...</option>
+              <option>Internet Dedicada</option><option>Banda Larga Fibra</option>
+              <option>PABX IP Virtual</option><option>E1 / SIP Trunk</option>
+              <option>Ponto-a-Ponto</option><option>MPLS</option>
+              <option>Celular Empresarial</option><option>Internet para Eventos</option>
+              <option>Outsourcing de TI</option><option>Outro / Não sei ainda</option>
+            </select>
+          </div>
+          <div class="cform-field"><label>Mensagem</label><textarea id="c-msg" rows="3" placeholder="Conte um pouco sobre sua necessidade..."></textarea></div>
+          <div id="c-feedback" class="c-feedback" style="display:none"></div>
+          <button class="c-submit-btn" onclick="submitContactForm()">Enviar mensagem ✉️</button>
+          <p class="c-privacy">🔒 Seus dados são protegidos e não serão compartilhados.</p>
+        </div>
+        <div id="ctab-whatsapp" class="ctab-panel">
+          <div class="contact-channel-card">
+            <div style="font-size:3rem;margin-bottom:12px">💬</div>
+            <h3>WhatsApp Comercial</h3>
+            <p>Atendimento rápido via WhatsApp.<br>Resposta em minutos durante horário comercial.</p>
+            <a class="c-channel-btn green" href="https://wa.me/5521000000000" target="_blank">Abrir WhatsApp →</a>
+            <small>Seg–Sex 8h às 18h · Sáb 9h às 13h</small>
+          </div>
+        </div>
+        <div id="ctab-phone" class="ctab-panel">
+          <div class="contact-channel-card">
+            <div style="font-size:3rem;margin-bottom:12px">📞</div>
+            <h3>0800 721 0888</h3>
+            <p>Ligação gratuita de qualquer operadora.<br>Suporte técnico e comercial 24h por dia.</p>
+            <a class="c-channel-btn" href="tel:08007210888">Ligar agora →</a>
+            <small>Disponível 24h · 7 dias por semana</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="logo-box">TC</div><div class="brand-text"><strong>TELECALL</strong><small>Portal CPaaS</small></div></div>
+    <nav class="menu">
+      <a href="index.html"      class="nav-link"><span class="ic">🏠</span> Início</a>
+      <a href="internet.html"    class="nav-link  active"><span class="ic">🌐</span> Internet</a>
+      <a href="telefonia.html"   class="nav-link"><span class="ic">📞</span> Telefonia</a>
+      <a href="rede.html"        class="nav-link"><span class="ic">🔗</span> Rede &amp; Infra</a>
+      <a href="mobilidade.html"  class="nav-link"><span class="ic">📱</span> Mobilidade</a>
+      <a href="solucoes.html"    class="nav-link"><span class="ic">🎯</span> Soluções</a>
+      <div class="menu-sep"></div>
+      <a href="contratos.html"   class="nav-link"><span class="ic">📋</span> Meus Contratos</a>
+      <a href="suporte.html"     class="nav-link"><span class="ic">🛠️</span> Suporte</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="avatar" id="avatarInitialSidebar">G</div>
+      <div class="uinfo"><strong id="userNameSidebar">Usuário</strong><span id="userLogin">@usuario</span></div>
+    </div>
+  </aside>
+  <div class="main-content">
+    <div class="content-section">
+      <div style="background:linear-gradient(135deg,#006633,#009933);color:#fff;padding:60px 40px;text-align:center;">
+        <div style="font-size:3rem;margin-bottom:12px">🌐</div>
+        <h1 style="font-size:2.4rem;font-weight:900;margin-bottom:10px">Planos de Internet</h1>
+        <p style="font-size:1rem;opacity:.9;max-width:600px;margin:0 auto">Fibra óptica com SLA garantido e suporte 24h</p>
+      </div>
+      <div class="oferta-strip" style="margin:24px 40px 0">
+        <span class="strip-icon">💡</span>
+        <span>Economize até 20% contratando combos Telecall.</span>
+        <a href="index.html" style="color:var(--green);text-decoration:underline;margin-left:4px">Ver combos →</a>
+      </div>
+      <div class="planos-section">
+        <div class="section-label">Telecall CPaaS</div>
+        <h2 class="section-title">Planos de Internet</h2>
+        <div class="planos-grid">
+      <div class="plano-card ">
+        <span class="plano-badge ">Mais vendido</span>
+        <div class="plano-header">
+          <div class="plano-category">Internet Dedicada</div>
+          <div class="plano-name">Link 100MB</div>
+          <div class="plano-desc">Fibra dedicada simétrica com SLA 99,5% e suporte 24h.</div>
+        </div>
+        <div class="plano-price">
+          <div class="price-label">A partir de</div>
+          <div class="price-value">R$ 890,00<span class="price-period">/mês</span></div>
+          <div class="price-note">Contrato 12 meses</div>
+        </div>
+        <button class="plano-btn outline" onclick="addToCart('Internet Dedicada – Link 100MB','R$ 890,00','Empresarial','linear-gradient(135deg,#006633,#009933)','IN')">Eu quero!</button>
+        <div class="plano-features"><div class="feat-item"><span>✓ SLA 99,5% garantido</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ IP fixo incluso</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Suporte técnico 24h</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Instalação inclusa</span><span class="feat-icon">✅</span></div></div>
+      </div>
+      <div class="plano-card featured">
+        <span class="plano-badge destaque">Recomendado</span>
+        <div class="plano-header">
+          <div class="plano-category">Internet Dedicada</div>
+          <div class="plano-name">Link 500MB</div>
+          <div class="plano-desc">Alta capacidade para médias e grandes empresas com redundância.</div>
+        </div>
+        <div class="plano-price">
+          <div class="price-label">A partir de</div>
+          <div class="price-value">R$ 2.490,00<span class="price-period">/mês</span></div>
+          <div class="price-note">Contrato 12 meses</div>
+        </div>
+        <button class="plano-btn " onclick="addToCart('Internet Dedicada – Link 500MB','R$ 2.490,00','Empresarial','linear-gradient(135deg,#006633,#009933)','IN')">Eu quero!</button>
+        <div class="plano-features"><div class="feat-item"><span>✓ Redundância de link</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Monitoramento 24h</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ IP fixo /29</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Relatório mensal</span><span class="feat-icon">✅</span></div></div>
+      </div>
+      <div class="plano-card ">
+        <span class="plano-badge ">Enterprise</span>
+        <div class="plano-header">
+          <div class="plano-category">Internet Dedicada</div>
+          <div class="plano-name">Link 1GB+</div>
+          <div class="plano-desc">Ultra capacidade para data centers com projeto dedicado.</div>
+        </div>
+        <div class="plano-price">
+          <div class="price-label">A partir de</div>
+          <div class="price-value">R$ 4.990,00<span class="price-period">/mês</span></div>
+          <div class="price-note">Projeto personalizado</div>
+        </div>
+        <button class="plano-btn outline" onclick="addToCart('Internet Dedicada – Link 1GB+','R$ 4.990,00','Empresarial','linear-gradient(135deg,#006633,#009933)','IN')">Eu quero!</button>
+        <div class="plano-features"><div class="feat-item"><span>✓ Capacidade gigabit</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Gerenciamento dedicado</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ SLA 99,9%</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Failover automático</span><span class="feat-icon">✅</span></div></div>
+      </div>
+      <div class="plano-card ">
+        
+        <div class="plano-header">
+          <div class="plano-category">Banda Larga</div>
+          <div class="plano-name">Fibra 200MB</div>
+          <div class="plano-desc">Internet fibra óptica para residências e pequenas empresas.</div>
+        </div>
+        <div class="plano-price">
+          <div class="price-label">A partir de</div>
+          <div class="price-value">R$ 149,90<span class="price-period">/mês</span></div>
+          <div class="price-note">Fidelidade 12 meses</div>
+        </div>
+        <button class="plano-btn outline" onclick="addToCart('Banda Larga – Fibra 200MB','R$ 149,90','Empresarial','linear-gradient(135deg,#006633,#009933)','BA')">Eu quero!</button>
+        <div class="plano-features"><div class="feat-item"><span>✓ Wi-Fi incluso</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ IP dinâmico</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Suporte online</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Sem limite de dados</span><span class="feat-icon">✅</span></div></div>
+      </div>
+      <div class="plano-card featured">
+        <span class="plano-badge destaque">Popular</span>
+        <div class="plano-header">
+          <div class="plano-category">Banda Larga</div>
+          <div class="plano-name">Fibra 500MB</div>
+          <div class="plano-desc">Velocidade premium para escritórios e equipes remotas.</div>
+        </div>
+        <div class="plano-price">
+          <div class="price-label">A partir de</div>
+          <div class="price-value">R$ 249,90<span class="price-period">/mês</span></div>
+          <div class="price-note">Fidelidade 12 meses</div>
+        </div>
+        <button class="plano-btn " onclick="addToCart('Banda Larga – Fibra 500MB','R$ 249,90','Empresarial','linear-gradient(135deg,#006633,#009933)','BA')">Eu quero!</button>
+        <div class="plano-features"><div class="feat-item"><span>✓ Roteador Wi-Fi 6</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Suporte prioritário</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ IP fixo opcional</span><span class="feat-icon">✅</span></div><div class="feat-item"><span>✓ Sem limite de dados</span><span class="feat-icon">✅</span></div></div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="footer-bottom" style="border-top:none;padding-top:0;">
+      <div class="footer-brand">📡 TELECALL</div>
+      <div>© 2026 Telecall Telecomunicações. Todos os direitos reservados.</div>
+      <div>CNPJ: 00.000.000/0001-00 · Rio de Janeiro, RJ · <a href="tel:08007210888" style="color:rgba(255,255,255,.7)">0800 721 0888</a></div>
+    </div>
+  </footer>
+<script src="telecall.js"></script>
+<script>initPage();</script>
+</body>
+</html>
